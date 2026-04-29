@@ -1,0 +1,271 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 9 0 R >> >> /Contents 4 0 R >> endobj
+4 0 obj << /Length 2618 >> stream
+BT
+/F1 10 Tf
+14 TL
+50 800 Td
+(# Light - Reflection & Refraction Study Packet Plan [CBSE Class 10]) Tj
+T*
+() Tj
+T*
+(## Executive Summary) Tj
+T*
+(We propose creating a board-aligned study packet on **Light - Reflection & Refraction** for Class 10 [CBSE-aligned]. The packet will include:) Tj
+T*
+(- Concise theory notes) Tj
+T*
+(- Labeled diagrams) Tj
+T*
+(- **400 MCQs** with answer key) Tj
+T*
+(- **100 short/long questions** with model answers) Tj
+T*
+() Tj
+T*
+(Primary references: NCERT Class 10 Science Chapter 9, CBSE syllabus overview, and recent board sample-paper trends.) Tj
+T*
+() Tj
+T*
+(## Prioritized Syllabus & Sources) Tj
+T*
+(- **NCERT + CBSE Core**: reflection and refraction, mirror/lens formulae, magnification, ray diagrams.) Tj
+T*
+(- **Official syllabus framing**: CBSE Science 2026-27 chapter-level expectations.) Tj
+T*
+(- **Past papers**: pattern analysis for MCQ, assertion-reason, case-based and numerical questions.) Tj
+T*
+(- **Supplementary references**: coaching/sample-paper ecosystems for trend confirmation.) Tj
+T*
+() Tj
+T*
+(## Key Topics) Tj
+T*
+(1. Reflection of light [plane mirror]) Tj
+T*
+(2. Spherical mirrors [concave/convex]) Tj
+T*
+(3. Refraction [Snell's law, refractive index, glass slab]) Tj
+T*
+(4. Lenses [convex/concave, formula, magnification, power]) Tj
+T*
+(5. Optional extensions only if required by board scope) Tj
+T*
+() Tj
+T*
+(## Topic-to-Question Distribution) Tj
+T*
+(| Topic | MCQs | Short [2-3m] | Long [5m] | Notes |) Tj
+T*
+(|---|---:|---:|---:|---|) Tj
+T*
+(| Reflection - Plane Mirror | 30 | 4 | 2 | Laws, virtual image, multiple mirrors |) Tj
+T*
+(| Reflection - Concave Mirror | 80 | 8 | 6 | Ray diagrams and formula use |) Tj
+T*
+(| Reflection - Convex Mirror | 20 | 3 | 2 | Diminished virtual images |) Tj
+T*
+(| Refraction - Glass Slab | 30 | 4 | 2 | Parallel emergent ray, lateral shift |) Tj
+T*
+(| Refraction - Index & Snell's Law | 30 | 4 | 3 | Numerical + conceptual |) Tj
+T*
+(| Lenses - Convex | 80 | 8 | 6 | Image formation + applications |) Tj
+T*
+(| Lenses - Concave | 20 | 3 | 2 | Virtual, erect image behavior |) Tj
+T*
+(| **Subtotal** | **290** | **34** | **23** | + mixed item bank to reach targets |) Tj
+T*
+() Tj
+T*
+(## MCQ Format Distribution [400]) Tj
+T*
+(| Type | Count | % |) Tj
+T*
+(|---|---:|---:|) Tj
+T*
+(| Recall/Concept | 160 | 40% |) Tj
+T*
+(| Numerical | 100 | 25% |) Tj
+T*
+(| Assertion-Reason | 40 | 10% |) Tj
+T*
+(| Case-Based | 60 | 15% |) Tj
+T*
+(| Diagram-Based | 40 | 10% |) Tj
+T*
+() Tj
+T*
+(## Sample MCQs [10]) Tj
+T*
+(1. Deviation-based mirror rotation question -> **Ans: C**) Tj
+T*
+(2. Concave mirror [object between F and 2F] -> **Ans: B**) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 9 0 R >> >> /Contents 6 0 R >> endobj
+6 0 obj << /Length 2241 >> stream
+BT
+/F1 10 Tf
+14 TL
+50 800 Td
+(3. Convex lens with f=10 cm and u=15 cm -> **Ans: B**) Tj
+T*
+(4. Refractive index meaning for n=1.5 -> **Ans: A**) Tj
+T*
+(5. Assertion-reason [convex mirror image nature] -> **Ans: A**) Tj
+T*
+(6. Glass slab emergent ray property -> **Ans: B**) Tj
+T*
+(7. Concave mirror with R=40 cm, object at 20 cm -> **Ans: C**) Tj
+T*
+(8. Object at C for concave mirror -> **Ans: A**) Tj
+T*
+(9. Object at infinity [convex lens] -> **Ans: A**) Tj
+T*
+(10. Two mirrors at 90 degrees -> **Ans: B**) Tj
+T*
+() Tj
+T*
+(## Sample Short/Long Questions) Tj
+T*
+(- Real vs virtual image differences) Tj
+T*
+(- Definition of refractive index and speed relation) Tj
+T*
+(- Why convex mirrors are used in rear-view mirrors) Tj
+T*
+(- Ray diagram exercise for concave mirror) Tj
+T*
+(- Lens numerical [magnification and focal length]) Tj
+T*
+() Tj
+T*
+(## Diagram Requirements) Tj
+T*
+(- Concave mirror image formation [object between F and C]) Tj
+T*
+(- Convex mirror diminished virtual image) Tj
+T*
+(- Refraction through rectangular glass slab) Tj
+T*
+(- Convex/concave lens standard rays) Tj
+T*
+(- Sign convention diagram for mirror/lens formula) Tj
+T*
+() Tj
+T*
+(## PDF Layout) Tj
+T*
+(- A4 portrait, clean section hierarchy) Tj
+T*
+(- Legible fonts [e.g., Arial/Calibri]) Tj
+T*
+(- Tables for distributions and answer keys) Tj
+T*
+(- Captions under each figure) Tj
+T*
+(- Answers placed immediately after each question-set block or in keyed appendix) Tj
+T*
+() Tj
+T*
+(## Workflow [Mermaid]) Tj
+T*
+(```mermaid) Tj
+T*
+(graph TD) Tj
+T*
+(    A[Gather Syllabus & Past Papers] --> B[Outline Topics & Coverage]) Tj
+T*
+(    B --> C[Draft Theory Notes & Examples]) Tj
+T*
+(    C --> D[Generate MCQs [400 Qs] by topic]) Tj
+T*
+(    C --> E[Generate Short/Long Qs [100 Qs] by topic]) Tj
+T*
+(    D --> F[Peer-review MCQs & Add Answer Key]) Tj
+T*
+(    E --> F[Peer-review SA/LA Qs & Answers]) Tj
+T*
+(    F --> G[Create/Collect Labeled Diagrams]) Tj
+T*
+(    G --> H[Assemble Content into PDF Layout]) Tj
+T*
+(    H --> I[Quality Checks [verify answers, plagiarism]]) Tj
+T*
+(    I --> J[Finalize PDF & Deliverables]) Tj
+T*
+(```) Tj
+T*
+() Tj
+T*
+(## Timeline [12 Weeks]) Tj
+T*
+(- Weeks 1-2: Planning and research) Tj
+T*
+(- Weeks 3-4: Theory notes and initial diagrams) Tj
+ET
+endstream endobj
+7 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 9 0 R >> >> /Contents 8 0 R >> endobj
+8 0 obj << /Length 759 >> stream
+BT
+/F1 10 Tf
+14 TL
+50 800 Td
+(- Weeks 5-7: MCQ creation) Tj
+T*
+(- Weeks 6-8: Short/long question creation) Tj
+T*
+(- Weeks 8-9: Review + diagram finalization) Tj
+T*
+(- Week 10: PDF compilation) Tj
+T*
+(- Weeks 10-11: QA [accuracy/plagiarism/formatting]) Tj
+T*
+(- Weeks 11-12: Final edits and delivery) Tj
+T*
+() Tj
+T*
+(## Quality Checks) Tj
+T*
+(- Recalculate all numericals) Tj
+T*
+(- Cross-check conceptual answers with NCERT) Tj
+T*
+(- Balance answer options A/B/C/D) Tj
+T*
+(- Remove duplicates and ambiguity) Tj
+T*
+(- Peer-review for board-level language and accuracy) Tj
+T*
+() Tj
+T*
+(## Final Deliverables) Tj
+T*
+(1. Printable PDF study packet) Tj
+T*
+(2. Editable source files) Tj
+T*
+(3. Image assets with attribution) Tj
+T*
+(4. Consolidated answer keys) Tj
+ET
+endstream endobj
+9 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000253 00000 n 
+0000002923 00000 n 
+0000003049 00000 n 
+0000005342 00000 n 
+0000005468 00000 n 
+0000006278 00000 n 
+trailer << /Size 10 /Root 1 0 R >>
+startxref
+6348
+%%EOF
