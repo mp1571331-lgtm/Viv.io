@@ -1,0 +1,1 @@
+export const SourceEditor=({value,onChange}:{value:string;onChange:(v:string)=>void})=><textarea aria-label='Source input' className='w-full min-h-36 rounded-2xl bg-zinc-900 p-4 focus:outline-none focus:ring-2 focus:ring-cyan-400' placeholder='Type rough prompt...' value={value} onChange={e=>onChange(e.target.value)} />;
