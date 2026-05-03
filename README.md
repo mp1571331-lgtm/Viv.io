@@ -1,20 +1,25 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Prompy MVP
 
-# Run and deploy your AI Studio app
+Mobile-first local prompt compiler. Core flow: type → detect → chips → rewrite → action.
 
-This contains everything you need to run your app locally.
+## Run
+- `npm install`
+- `npm run dev`
+- `npm run test`
 
-View your app in AI Studio: https://ai.studio/apps/6086f258-2629-42c3-9dff-77f592de4fe2
+## Architecture
+- `src/state/reducer.ts`: single editor reducer (`useReducer`) and transitions.
+- `src/engine/detection.ts`: deterministic weighted local intent/mode detection.
+- `src/engine/rewrite.ts`: IR-style mode-specific renderers (`short`, `detailed`, `image`, `study`, `code`).
+- `src/persistence/storage.ts`: localStorage preferences.
+- `src/ai/fallbackClient.ts`: future network fallback interface, disabled by default.
+- UI components under `src/components/*` for shell/editor/chips/preview/actions/history/presets/settings/announcements.
 
-## Run Locally
+## Privacy
+- Local-first; no network dependency for detection/rewrite.
+- Future fallback should use placeholder-redaction before sending.
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Next steps (stubbed)
+- IndexedDB retention and cleanup for full history/preset cache.
+- Workerized detection pipeline for heavy inputs.
+- Native share sheet / keyboard extension adapters.

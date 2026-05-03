@@ -1,0 +1,1 @@
+export const RewritePreview=({text}:{text:string})=><section className='rounded-2xl bg-zinc-900 p-4'><h2 className='text-sm text-zinc-400 mb-2'>Rewrite Preview</h2><pre className='whitespace-pre-wrap text-sm'>{text||'Start typing to generate rewrite.'}</pre></section>;
